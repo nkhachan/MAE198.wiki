@@ -1,12 +1,18 @@
 In order to set up this system to allow the RC car to move autonomously, the following electronics are used:
 
--Raspberry pi
--SainSmart Wide Angle Fish-Eye Camera Lenses <br />
--USB step down power connector
--emyLo Relay with remote control
--Adafrit 16-channel PMW board 
--LED to indicate state of relay/connection of Rpi to PWM board  (Red for active and Blue for inactive
--Turnigy 3000mAh LiPo battery
--MicroUSB-USB cable
+-Raspberry pi<br />
+-SainSmart Wide Angle Fish-Eye Camera Lenses<br />
+-USB step down power connector<br />
+-emyLo Relay with remote control<br />
+-Adafrit 16-channel PMW board<br /> 
+-LED to indicate state of relay/connection of Rpi to PWM board (Red for active and Blue for inactive)<br />
+-Turnigy 3000mAh LiPo battery<br />
+-MicroUSB-USB cable<br />
+
+## Setting up the Raspberry Pi
+### Flashing the DonkeyCar OS onto the Raspberry Pi
+Download the following [DonkeyCar Image](https://www.dropbox.com/s/wiudnm2dcsvoquu/donkey_v22.img.zip?dl=0) onto your computer. Unzip it and flash it onto a SD card using Etcher, or WinDisk Imager.
+
+
 
 
