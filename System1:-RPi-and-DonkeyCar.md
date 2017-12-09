@@ -46,4 +46,4 @@ On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.con
 
 ## Wiring together the Components
 The diagram for connecting all the components is below:
-[[https://github.com/nkhachan/MAE198/blob/master/System1:%20RPi%20and%20DonkeyCar/System%201%20Wiring%20Diagram-1.jpg|alt=Baseplate]]
+[[https://github.com/nkhachan/MAE198/blob/master/System1:%20RPi%20and%20DonkeyCar/System%201%20Wiring%20Diagram-1.jpg|alt=System 1 Wiring Diagram]]
