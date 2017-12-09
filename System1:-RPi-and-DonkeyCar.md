@@ -49,8 +49,11 @@ In order to ssh from Linux, make sure you have installed ssh (using sudo raspi-c
 
 <pre>
 <kbd>
-ssh pi@ucsdrobocarrpi0<group number>.local
+ssh pi@pi_name
 </pre>
+
+Note:In MAE 198 name is likely "pi@ucsdrobocarrpi03.local"
+
 
 ## Wiring together the Components
 The diagram for connecting all the components is below:
