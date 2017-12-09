@@ -1,6 +1,10 @@
 # Welcome to the MAE198: Introduction to Autonomous Vehicles Wiki!
-### Fall 2017 
-### Members: Noopur Khachane(ECE), Alec Schardein(MAE), Christopher Yin(ECE), and Aamir Rasheed(MAE)
+# Fall 2017 
+# Members: Noopur Khachane(ECE), Alec Schardein(MAE), Christopher Yin(ECE), and Aamir Rasheed(MAE)
+## Overview
+This is the documentation for our project at UC San Diego for the class MAE 198. 
+
+
 
 ## The Body
 The initial body was a ⅛ size [Basher Sabertooth RC car](https://hobbyking.com/en_us/basher-sabertooth-1-8-scale-truggy-arr.html) The top is removed and replaced with a flat plate which all the electronics are placed on. Our plate looked like this.
