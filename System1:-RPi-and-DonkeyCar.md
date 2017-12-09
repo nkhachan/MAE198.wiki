@@ -43,6 +43,11 @@ network={<br />
 </pre>
 
 On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.conf where it may be edited later.
+
+## Wiring together the Components
+The diagram for connecting all the components is below:
+[[https://github.com/nkhachan/MAE198/blob/master/System1:%20RPi%20and%20DonkeyCar/System%201%20Wiring%20Diagram-1.jpg|alt=System 1 Wiring Diagram]]
+
 ## Train your car for the first time!
 ### SSH into the RPI
 In order to ssh from Linux, make sure you have installed ssh (using sudo raspi-config). Connect to the network that the rpi is on, i.e. UCSDRoboCar2.4GHz_lab or UCSDRoboCar2.4GHz.
@@ -52,9 +57,6 @@ In order to ssh from Linux, make sure you have installed ssh (using sudo raspi-c
 ssh pi@pi_name
 </pre>
 
-Note:In MAE 198 name is likely "pi@ucsdrobocarrpi03.local"
+Note: In MAE 198 name is likely "pi@ucsdrobocarrpi03.local"
 
-
-## Wiring together the Components
-The diagram for connecting all the components is below:
-[[https://github.com/nkhachan/MAE198/blob/master/System1:%20RPi%20and%20DonkeyCar/System%201%20Wiring%20Diagram-1.jpg|alt=System 1 Wiring Diagram]]
+When you get connected to the rpi, you will likely see a folder titled d2. This folder contains most of the functionality that will need to be tampered with. 
