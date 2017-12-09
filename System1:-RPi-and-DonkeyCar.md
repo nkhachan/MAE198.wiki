@@ -123,7 +123,8 @@ Whenever you want to start driving your car with the joystick, you will need to 
 The --js tag allows you to control the the throttle and angle with your PS3 controller. Whenever a command is sent, i.e. the throttle (right stick) or angle (left stick) is moved from equilibrium, a picture will be taken and the correlating angle and throttle will be recorded. This means that even if you have run the manage.py drive command and you aren't touching the PS3 controller, it will not be collecting data. 
 
 **Using the Web Controller**
-Whenever you want to use the Web Controller, which allows you to test different driving modes from your computer run the manage.py drive command without the --js tag. Before doing so, note the IP address using the following command 
+Whenever you want to use the Web Controller, which allows you to test different driving modes from your computer run the manage.py drive command without the --js tag. Before doing so, note the IP address using the following command
+ 
 <pre> 
 <kbd>
 hostname -I
@@ -134,4 +135,12 @@ Start the car with the following command
 <kbd>
 ~/d2/manage.py drive --js
 </pre>
+
+To access the web controller, open a web-browser and type in the address bar:
+<pre> 
+<kbd>
+<IP ADDRESS>:8887
+</pre>
+
+[[http://docs.donkeycar.com/assets/drive_UI.png|alt=web controller]]
 ### Test the model
