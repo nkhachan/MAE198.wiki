@@ -61,9 +61,77 @@ Note: In MAE 198 name is likely "pi@ucsdrobocarrpi03.local"
 
 When you get connected to the rpi, you will likely see a folder titled d2. This folder contains most of the functionality that will need to be tampered with. 
 
-### Configure the RPi
+### SetUp DonkeyCar on your Computer
+
+Follow the instructions to install DonkeyCar on your respective OS from the donkeycar [documentation](http://docs.donkeycar.com/guide/install_software/). 
+Remember to initialize a car into a file called "d2" with the following line:
+
+<pre>
+<kbd>
+donkey createcar --path ~/d2
+</pre>
+
+Once again, this folder will contain much of the functionality necessary. 
+
+### Configure your PlayStation Controller
+In order to connect the PlayStation Controller via Bluetooth, first enter the following commands to install the correct programs:
+
+<pre>
+<kbd>
+sudo apt-get install bluetooth libbluetooth3 libusb-dev
+sudo systemctl enable bluetooth.service
+sudo usermod -G bluetooth -a pi
+</pre>
+
+Next, connect the bluetooth plays tation controller to the RPi via USB port. Push the center logo button and type the following commands to pair it. 
+
+<pre>
+<kbd>
+wget http://www.pabr.org/sixlinux/sixpair.c
+gcc -o sixpair sixpair.c -lusb
+sudo ./sixpair
+
+bluetoothctl
+agent on
+devices
+trust <MAC ADDRESS>
+default-agent
+quit
+</pre>
+
+Disconnect the PS3 controller from RPi. 
+
+Test that the connection by checking if RPi has the PS3 controller listed under its devices:
+
+<pre>
+<kbd>
+ls /dev/input/js0
+</pre>
 
 ### Train a model 
+Now that donkeycar is installed on both the raspberry pi and your laptop, and the controller is connected you can get ready to train a model. 
 
+Make sure that the electronics are connected to its LiPo battery and that your RC car is connected to its 2 batteries. The LED should be shining blue for disabled, if it is not, click on the relay remote to disable the car. 
 
+**Using Joystick**
+Whenever you want to start driving your car with the joystick, you will need to run the following command 
+<pre> 
+<kbd>
+~/d2/manage.py drive --js
+</pre>
+
+The --js tag allows you to control the the throttle and angle with your PS3 controller. Whenever a command is sent, i.e. the throttle (right stick) or angle (left stick) is moved from equilibrium, a picture will be taken and the correlating angle and throttle will be recorded. This means that even if you have run the manage.py drive command and you aren't touching the PS3 controller, it will not be collecting data. 
+
+**Using the Web Controller**
+Whenever you want to use the Web Controller, which allows you to test different driving modes from your computer run the manage.py drive command without the --js tag. Before doing so, note the IP address using the following command 
+<pre> 
+<kbd>
+hostname -I
+</pre>
+
+Start the car with the following command 
+<pre> 
+<kbd>
+~/d2/manage.py drive --js
+</pre>
 ### Test the model
