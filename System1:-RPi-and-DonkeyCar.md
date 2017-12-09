@@ -139,7 +139,7 @@ Start the car with the following command
 To access the web controller, open a web-browser and type in the address bar:
 <pre> 
 <kbd>
-<IP ADDRESS>:8887
+IP ADDRESS:8887
 </pre>
 
 [[http://docs.donkeycar.com/assets/drive_UI.png|alt=web controller]]
