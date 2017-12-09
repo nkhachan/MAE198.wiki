@@ -43,6 +43,14 @@ network={<br />
 </pre>
 
 On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.conf where it may be edited later.
+## Train your car for the first time!
+### SSH into the RPI
+In order to ssh from Linux, make sure you have installed ssh (using sudo raspi-config). Connect to the network that the rpi is on, i.e. UCSDRoboCar2.4GHz_lab or UCSDRoboCar2.4GHz.
+
+<pre>
+<kbd>
+ssh pi@ucsdrobocarrpi0<group number>.local
+</pre>
 
 ## Wiring together the Components
 The diagram for connecting all the components is below:
