@@ -1,7 +1,7 @@
 In order to set up this system to allow the RC car to move autonomously, the following electronics are used:
 
 -Raspberry pi
--SainSmart Wide Angle Fish-Eye Camera Lenses 
+-SainSmart Wide Angle Fish-Eye Camera Lenses <br />
 -USB step down power connector
 -emyLo Relay with remote control
 -Adafrit 16-channel PMW board 
