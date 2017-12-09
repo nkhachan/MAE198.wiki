@@ -11,3 +11,7 @@ In order to set up this system to allow the RC car to move autonomously, the fol
 ## Troubleshooting
 ### When car is put into AUTO it goes full throttle backwards
 1.) Change the state to MANUAL and push the throttle forwards. It is possible that if it was set to full throttle backwards the last time it was in MANUAL, it will move that way in AUTO. 
+
+## Wiring together the Components
+The diagram for connecting all the components is below:
+[[https://github.com/nkhachan/MAE198/blob/master/System2:%20Pixhawk%20and%20GPS/System%202%20Wiring%20Diagram-1.jpg|alt=System 2 Wiring Diagram]]
