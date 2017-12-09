@@ -1,3 +1,4 @@
+## Electronic Components
 In order to set up this system to allow the RC car to move autonomously, the following electronics are used:
 
 -Raspberry pi<br />
@@ -13,6 +14,29 @@ In order to set up this system to allow the RC car to move autonomously, the fol
 ### Flashing the DonkeyCar OS onto the Raspberry Pi
 Download the following [DonkeyCar Image](https://www.dropbox.com/s/wiudnm2dcsvoquu/donkey_v22.img.zip?dl=0) onto your computer. Unzip it and flash it onto a SD card using Etcher, or WinDisk Imager.
 
+### Connect your Raspberry Pi to a Network 
+To give the RPi access to the network, you must include a file which will have the network information and password. In order to do this create a text file called “wpa_supplicant.conf” and put it in the SD Card. 
 
+"
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev<br />
+update_config=1<br />
+country=US<br />
 
+network={<br />
+    ssid="UCSDRoboCar2.4GHz"<br />
+    key_mgmt=WPA-PSK<br />
+    psk="UCSDrobocars2017"<br />
+    priority=60<br />
+    id_str="ucsdrobocarsfield"<br />
+}<br />
 
+network={<br />
+    ssid="UCSDRoboCar2.4GHz_lab"<br />
+    key_mgmt=WPA-PSK<br />
+    psk="UCSDrobocars2017"<br />
+    priority=50<br />
+    id_str="ucsdrobocarlab"<br />
+
+}<br />
+"
+On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.conf where it may be edited later.
