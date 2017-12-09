@@ -1,5 +1,5 @@
 # Welcome to the MAE198: Introduction to Autonomous Vehicles Wiki!
-Fall 2017 < /br>
+Fall 2017 <br />
 Members: Noopur Khachane(ECE), Alec Schardein(MAE), Christopher Yin(ECE), and Aamir Rasheed(MAE)
 ## Overview
 This is the documentation for our project at UC San Diego for the class MAE 198. We put together two systems: One using a Raspberry Pi and the [DonkeyCar](http://www.donkeycar.com/) platform and the other using the Pixhawk flight controller and GPS. The Body page gives the initial changes made to the RC car. To find out how to set up each individual system read the System 1 and System 2 pages. Check it out!
