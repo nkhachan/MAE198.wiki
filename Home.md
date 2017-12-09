@@ -6,6 +6,6 @@ This is the documentation for our project at UC San Diego for the class MAE 198.
 
 ## Table of Contents
 ### [The Body](https://github.com/nkhachan/MAE198/wiki/The-Body)
-System1: RPi and DonkeyCar
-System2: Pixhawk and GPS
-Ideas for the future
+### [System1: RPi and DonkeyCar](https://github.com/nkhachan/MAE198/wiki/System1:-RPi-and-DonkeyCar)
+### [System2: Pixhawk and GPS](https://github.com/nkhachan/MAE198/wiki/System2:-Pixhawk-and-GPS)
+### [Ideas for the future](https://github.com/nkhachan/MAE198/wiki/Ideas-for-the-Future)
