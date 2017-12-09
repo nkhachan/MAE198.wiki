@@ -7,4 +7,11 @@ The initial body was a ⅛ size [Basher Sabertooth RC car](https://hobbyking.com
 
 [[https://github.com/nkhachan/MAE198/blob/master/CAD%20models/Electronics%20Plate%20/Baseplate/Baseplate.PNG|alt=Baseplate]]
 
-You can find the step file for the CAD drawing in [CAD models]( MAE198/CAD models/Electronics Plate /Baseplate/Baseplate.STEP )
+You can find the step file for the CAD drawing in MAE198/CAD models/Electronics Plate/Baseplate/Baseplate.STEP
+In order to mount the plate onto the RC car, place the Baseplate mounts (MAE198/CAD models/Electronics Plate /Baseplate Mount/Baseplate Mount.step) underneath the Baseplate. 
+
+The full assembly of the baseplate with the mounts and camera mounts attached looks like this 
+
+[[https://github.com/nkhachan/MAE198/blob/master/CAD%20models/Plate%20and%20Camera%20Diagrams/Plate%20Assembly.PNG|alt=Baseplate Assembly]]
+
+Note: The camera mounts are only for the System 1, and will be further explained in the folder System 1: RPi and DonkeyCar. 
