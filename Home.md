@@ -11,7 +11,7 @@ The initial body was a ⅛ size [Basher Sabertooth RC car](https://hobbyking.com
 
 You can find the step file for the CAD drawing [here](https://github.com/nkhachan/MAE198/blob/master/CAD%20models/Electronics%20Plate%20/Baseplate/Baseplate.STEP). In order to mount the plate onto the RC car, place the [Baseplate mounts](https://github.com/nkhachan/MAE198/blob/master/CAD%20models/Electronics%20Plate%20/Baseplate%20Mount/Baseplate%20Mount.step) underneath the Baseplate. 
 
-The full assembly of the baseplate with the mounts and camera mounts attached looks like this 
+The full assembly of the baseplate with the baseplate and camera mounts attached looks like this 
 
 [[https://github.com/nkhachan/MAE198/blob/master/CAD%20models/Plate%20and%20Camera%20Diagrams/Plate%20Assembly.PNG|alt=Baseplate Assembly]]
 
