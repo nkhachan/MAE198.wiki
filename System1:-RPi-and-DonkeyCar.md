@@ -17,10 +17,11 @@ Download the following [DonkeyCar Image](https://www.dropbox.com/s/wiudnm2dcsvoq
 ### Connect your Raspberry Pi to a Network 
 To give the RPi access to the network, you must include a file which will have the network information and password. In order to do this create a text file called “wpa_supplicant.conf” and put it in the SD Card. 
 
-"
+<kbd>
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev<br />
 update_config=1<br />
 country=US<br />
+
 
 network={<br />
     ssid="UCSDRoboCar2.4GHz"<br />
@@ -38,5 +39,6 @@ network={<br />
     id_str="ucsdrobocarlab"<br />
 
 }<br />
-"
+<kbd>
+
 On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.conf where it may be edited later.
