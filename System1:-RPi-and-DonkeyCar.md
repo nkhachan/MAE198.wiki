@@ -115,11 +115,11 @@ Make sure that the electronics are connected to its LiPo battery and that your R
 
 **Using Joystick**
 Whenever you want to start driving your car with the joystick, you will need to run the following command 
-<pre> 
+
+<pre>
 <kbd>
 ~/d2/manage.py drive --js
 </pre>
-
 The --js tag allows you to control the the throttle and angle with your PS3 controller. Whenever a command is sent, i.e. the throttle (right stick) or angle (left stick) is moved from equilibrium, a picture will be taken and the correlating angle and throttle will be recorded. This means that even if you have run the manage.py drive command and you aren't touching the PS3 controller, it will not be collecting data. 
 
 **Using the Web Controller**
