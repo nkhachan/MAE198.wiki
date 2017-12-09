@@ -9,3 +9,5 @@ The full assembly of the baseplate with the baseplate and camera mounts attached
 [[https://github.com/nkhachan/MAE198/blob/master/CAD%20models/Plate%20and%20Camera%20Diagrams/Plate%20Assembly.PNG|alt=Baseplate Assembly]]
 
 Note: The camera mounts are only for the System 1, and will be further explained in the folder System 1: RPi and DonkeyCar. 
+
+In terms of electronics, the RC Car is powered by 2 xV LiPo Batteries that together power the ESC. System 1 is powered independently by a separate LiPo battery and System 2 is powered by the ESC. 
