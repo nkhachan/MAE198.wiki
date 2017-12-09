@@ -4,4 +4,5 @@
 
 ## The Body
 The initial body was a ⅛ size [Basher Sabertooth RC car](https://hobbyking.com/en_us/basher-sabertooth-1-8-scale-truggy-arr.html) The top is removed and replaced with a flat plate which all the electronics are placed on. Our plate looked like this.
-![ Image1](https://drive.google.com/file/d/10rOZJg862Dk2tFlI2WsMyx0RJtYa3jmz/view?usp=sharing)
+
+![]( MAE198/CAD models/Electronics Plate /Baseplate/Baseplate.PNG )
