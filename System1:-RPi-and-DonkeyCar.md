@@ -43,3 +43,5 @@ network={<br />
 </pre>
 
 On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.conf where it may be edited later.
+
+## Wiring together the Components
