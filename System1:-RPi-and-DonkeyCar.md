@@ -172,7 +172,7 @@ After you are done, escape from the script and go to the ~/d2/data folder and ch
 Now that you have a tub of images, transfer them from the RPi to your own computer. with:
 <pre> 
 <kbd>
-rsync -r pi@\<your_pi_ip_address>:~/d2/data/<desired_tub_or_tubs> <directory_on_your_computer>
+rsync -r pi@\`your_pi_ip_address`:~/d2/data/<desired_tub_or_tubs> <directory_on_your_computer>
 </pre>
 
 ### Test the model
