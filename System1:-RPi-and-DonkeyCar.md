@@ -148,6 +148,7 @@ Make sure that the electronics are connected to its LiPo battery and that your R
 
 **Driving Modes**
 The car operates in 3 major modes:<br>
+
 User - The user controls both throttle and steering (via joystick or webcontroller)
 Local Angle - User controls throttle and steering is based on model
 Local - User and Throttle is controlled based on model
