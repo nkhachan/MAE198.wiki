@@ -12,7 +12,7 @@ The diagram for connecting all the components is below:
 [[https://github.com/nkhachan/MAE198/blob/master/System2:%20Pixhawk%20and%20GPS/System%202%20Wiring%20Diagram-1.jpg|alt=System 2 Wiring Diagram]]
 
 ## Download Software
-Download [Mission Planner](firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi)for Windows. There is also a software called APM planner that is compatible with Mac, Windows and Linux, however we used Mission Planner and so this documentation is for that software. 
+Download [Mission Planner](firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi) for Windows. There is also a software called APM planner that is compatible with Mac, Windows and Linux, however we used Mission Planner and so this documentation is for that software. 
 
 ## Troubleshooting
 ### When car is put into AUTO it goes full throttle backwards
