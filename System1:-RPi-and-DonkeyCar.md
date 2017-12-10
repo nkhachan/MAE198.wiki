@@ -141,6 +141,10 @@ To access the web controller, open a web-browser and type in the address bar:
 IP ADDRESS:8887
 </pre>
 
+The following is the interface for the web controller:
+[[http://docs.donkeycar.com/assets/drive_UI.png|alt=web controller]]
+As you can see you can switch between driving modes(explained below) and control the throttle with the pad on the right. 
+
 ## Train a Model
 Now that donkeycar is installed on both the raspberry pi and your laptop you can get ready to train a model. 
 
@@ -149,9 +153,9 @@ Make sure that the electronics are connected to its LiPo battery and that your R
 **Driving Modes**
 The car operates in 3 major modes:<br>
 
-User - The user controls both throttle and steering (via joystick or webcontroller)
-Local Angle - User controls throttle and steering is based on model
-Local - User and Throttle is controlled based on model
+User - The user controls both throttle and steering (via joystick or webcontroller)<br>
+Local Angle - User controls throttle and steering is based on model<br>
+Local - User and Throttle is controlled based on model<br>
 Note: On the PS3 switching modes can be done with the START button and you start off in User mode. You can see the switching of modes on the terminal ssh'd into the RPi after you run the manage.py drive command. 
 
 Start the car using 
@@ -160,7 +164,16 @@ Start the car using
 python manage.py drive
 </pre>
 
-either with or without --js tag based on which controller is desired. Set the car on the track and run it around the track for around 10-15 laps. After you are done, escape from the script and go to the ~/d2/data folder and check that a tub folder has been created with the jpg and json files. Now that you have confirmed that you have enough pictures (you usually need 
+either with or without --js tag based on which controller is desired. Set the car on the track and run it around the track for around 10 laps. 
 
-[[http://docs.donkeycar.com/assets/drive_UI.png|alt=web controller]]
+After you are done, escape from the script and go to the ~/d2/data folder and check that a tub folder has been created with the jpg and json files. Now that you have confirmed that you have enough pictures (you usually need about 10-15k images). Every time you run the manage.py drive command, a new tub will be created, and multiple tubs can be put together to make a single model. 
+
+### Make the model 
+Now that you have a tub of images, transfer them from the RPi to your own computer. with:
+<pre> 
+<kbd>
+rsync -r pi@\<your_pi_ip_address>:~/d2/data/<desired_tub_or_tubs> <directory_on_your_computer>
+</pre>
+
 ### Test the model
+
