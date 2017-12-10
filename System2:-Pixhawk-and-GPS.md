@@ -15,3 +15,6 @@ In order to set up this system to allow the RC car to move autonomously, the fol
 ## Wiring together the Components
 The diagram for connecting all the components is below:
 [[https://github.com/nkhachan/MAE198/blob/master/System2:%20Pixhawk%20and%20GPS/System%202%20Wiring%20Diagram-1.jpg|alt=System 2 Wiring Diagram]]
+
+## Download Software
+Download Ardupilot for Windows. There is also a software called APM planner that is compatible with Mac, Windows and Linux, however we used Ardupilot and so this documentation is for that software. 
