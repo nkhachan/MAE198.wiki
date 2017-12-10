@@ -1,15 +1,3 @@
-## Electronic Components
-In order to set up this system to allow the RC car to move autonomously, the following electronics are used:
-
--Raspberry pi<br />
--SainSmart Wide Angle Fish-Eye Camera Lenses<br />
--USB step down power connector<br />
--emyLo Relay with remote control<br />
--Adafrit 16-channel PMW board<br /> 
--LED to indicate state of relay/connection of Rpi to PWM board (Red for active and Blue for inactive)<br />
--Turnigy 3000mAh LiPo battery<br />
--MicroUSB-USB cable<br />
-
 ## Setting up the Raspberry Pi
 ### Flashing the DonkeyCar OS onto the Raspberry Pi
 Download the following [DonkeyCar Image](https://www.dropbox.com/s/wiudnm2dcsvoquu/donkey_v22.img.zip?dl=0) onto your computer. Unzip it and flash it onto a SD card using Etcher, or WinDisk Imager.
@@ -45,6 +33,18 @@ network={<br />
 On first boot, this file will be moved to /etc/wpa_supplicant/wpa_supplicant.conf where it may be edited later.
 
 ## Wiring together the Components
+### Electronic Components
+In order to set up this system to allow the RC car to move autonomously, the following electronics are used:
+
+-Raspberry pi<br />
+-SainSmart Wide Angle Fish-Eye Camera Lenses<br />
+-USB step down power connector<br />
+-emyLo Relay with remote control<br />
+-Adafrit 16-channel PMW board<br /> 
+-LED to indicate state of relay/connection of Rpi to PWM board (Red for active and Blue for inactive)<br />
+-Turnigy 3000mAh LiPo battery<br />
+-MicroUSB-USB cable<br />
+
 The diagram for connecting all the components is below:
 [[https://github.com/nkhachan/MAE198/blob/master/System1:%20RPi%20and%20DonkeyCar/System%201%20Wiring%20Diagram-1.jpg|alt=System 1 Wiring Diagram]]
 
