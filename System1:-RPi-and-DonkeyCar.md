@@ -172,8 +172,21 @@ After you are done, escape from the script and go to the ~/d2/data folder and ch
 Now that you have a tub of images, transfer them from the RPi to your own computer. with:
 <pre> 
 <kbd>
-rsync -r pi@ucsdrobocarrpi03.local:~/d2/data/desired_tub_or_tubs /d2/data/directory_on_computer
+rsync -r  pi@ucsdrobocarrpi03.local:~/d2/data/desired_tub_or_tubs  /d2/data/directory_on_computer
 </pre>
 
+After this go into your local d2 directory and run with a desired model name (here it is mypilot):
+
+<pre> 
+<kbd>
+python /d2/manage.py train --tub tub_folder_names_comma_separated --model ./models/mypilot
+</pre>
+
+Sync the model back onto your RPi so that it can be used to run the car. 
+
+<pre> 
+<kbd>
+rsync -r  /d2/models/mypilot pi@ucsdrobocarrpi03.local:~/d2/modles/mypilot
+</pre>
 ### Test the model
 
