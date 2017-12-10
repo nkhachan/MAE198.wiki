@@ -108,18 +108,17 @@ Test that the connection by checking if RPi has the PS3 controller listed under 
 ls /dev/input/js0
 </pre>
 
-### Train a model 
-Now that donkeycar is installed on both the raspberry pi and your laptop, and the controller is connected you can get ready to train a model. 
+### Choose a Controller 
+The car can be started with connection to either the PS3 Controller or using the Web Controller. This section explains how to choose one over the other 
 
-Make sure that the electronics are connected to its LiPo battery and that your RC car is connected to its 2 batteries. The LED should be shining blue for disabled, if it is not, click on the relay remote to disable the car. 
-
-**Using Joystick**
+**Using PS3 Controller**
 Whenever you want to start driving your car with the joystick, you will need to run the following command 
 
 <pre>
 <kbd>
 ~/d2/manage.py drive --js
 </pre>
+
 The --js tag allows you to control the the throttle and angle with your PS3 controller. Whenever a command is sent, i.e. the throttle (right stick) or angle (left stick) is moved from equilibrium, a picture will be taken and the correlating angle and throttle will be recorded. This means that even if you have run the manage.py drive command and you aren't touching the PS3 controller, it will not be collecting data. 
 
 **Using the Web Controller**
@@ -133,7 +132,7 @@ hostname -I
 Start the car with the following command 
 <pre> 
 <kbd>
-~/d2/manage.py drive --js
+~/d2/manage.py drive
 </pre>
 
 To access the web controller, open a web-browser and type in the address bar:
@@ -141,6 +140,26 @@ To access the web controller, open a web-browser and type in the address bar:
 <kbd>
 IP ADDRESS:8887
 </pre>
+
+## Train a Model
+Now that donkeycar is installed on both the raspberry pi and your laptop you can get ready to train a model. 
+
+Make sure that the electronics are connected to its LiPo battery and that your RC car is connected to its 2 batteries. The LED should be shining blue for disabled, if it is not, click on the relay remote to disable the car. 
+
+**Driving Modes**
+The car operates in 3 major modes:<br>
+User - The user controls both throttle and steering (via joystick or webcontroller)
+Local Angle - User controls throttle and steering is based on model
+Local - User and Throttle is controlled based on model
+Note: On the PS3 switching modes can be done with the START button and you start off in User mode. You can see the switching of modes on the terminal ssh'd into the RPi after you run the manage.py drive command. 
+
+Start the car using 
+<pre> 
+<kbd>
+python manage.py drive
+</pre>
+
+either with or without --js tag based on which controller is desired. Set the car on the track and run it around the track for around 10-15 laps. After you are done, escape from the script and go to the ~/d2/data folder and check that a tub folder has been created with the jpg and json files. Now that you have confirmed that you have enough pictures (you usually need 
 
 [[http://docs.donkeycar.com/assets/drive_UI.png|alt=web controller]]
 ### Test the model
