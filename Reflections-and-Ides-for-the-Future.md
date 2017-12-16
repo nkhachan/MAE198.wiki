@@ -1,4 +1,7 @@
-### Aamir
+### Alec Schardein
+### Noopur Khachane
+### Christopher Yin
+### Aamir Rasheed
 
 Initially in the quarter, I think I started out with a lot of enthusiasm for the class. I was
 extremely optimistic about how much we could achieve, and I felt like I was going to take this
