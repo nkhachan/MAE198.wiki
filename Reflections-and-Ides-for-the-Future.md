@@ -1,4 +1,8 @@
-### Alec Schardein
+## Ideas for the Future
+### Communication between Pixhawk and Raspberry Pi
+### Integration with ROS
+### Better Image Processing
+## Reflections
 ### Noopur Khachane
 ### Christopher Yin
 ### Aamir Rasheed
