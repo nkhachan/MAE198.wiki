@@ -190,3 +190,5 @@ rsync -r  /d2/models/mypilot pi@ucsdrobocarrpi03.local:~/d2/modles/mypilot
 </pre>
 ### Test the model
 
+## Our Project
+Our goal was to improve the image processing in order to prevent external effects from impacting the image quality. In order to do this we chose to add some image processing capabilities directly to the 
