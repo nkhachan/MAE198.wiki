@@ -191,4 +191,6 @@ rsync -r  /d2/models/mypilot pi@ucsdrobocarrpi03.local:~/d2/modles/mypilot
 ### Test the model
 
 ## Our Project
-Our goal was to improve the image processing in order to prevent external effects from impacting the image quality. In order to do this we chose to add some image processing capabilities directly to the images being taken from the camera. This meant that before the images were stored in 
+Our goal was to improve the image processing in order to prevent external effects from impacting the image quality. In order to do this we chose to add some image processing capabilities directly to the images being taken from the camera. This meant that before the images were stored in tub, the whole image except the white lines and yellow center lines would be blacked out. 
+
+### 
