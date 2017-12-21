@@ -193,4 +193,12 @@ rsync -r  /d2/models/mypilot pi@ucsdrobocarrpi03.local:~/d2/modles/mypilot
 ## Our Project
 Our goal was to improve the image processing in order to prevent external effects from impacting the image quality. In order to do this we chose to add some image processing capabilities directly to the images being taken from the camera. This meant that before the images were stored in tub, the whole image except the white lines and yellow center lines would be blacked out. 
 
-### 
+### Perspective Transform
+One of the methods used to remove distortion from images taken from our camera, which has a fish-eye lens is a perspective transform. We used example code found on this github website. The code can be found here. An example of its effects can be seen below:
+
+
+
+
+
+
+We tried 
